@@ -1,0 +1,6 @@
+@CCI.API_HostAddress = http://localhost:5223
+
+GET {{CCI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

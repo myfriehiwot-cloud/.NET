@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CCI.API\CCI.API.csproj" />
+  <Project Path="CCI.Application\CCI.Application.csproj" />
+  <Project Path="CCI.Domain\CCI.Domain.csproj" />
+  <Project Path="CCI.Infrastructure\CCI.Infrastructure.csproj" />
+</Solution>
